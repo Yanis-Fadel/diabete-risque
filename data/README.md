@@ -9,6 +9,9 @@ Le projet utilise le **Pima Indians Diabetes Database** (768 patientes, 8 variab
 3. Cliquez sur **Download**, dézippez et placez `diabetes.csv` **dans ce dossier** : `data/diabetes.csv`.
 4. Relancez l'entraînement : `PYTHONPATH=src python -m diabete.train`
 
+Autre source : le même dataset est disponible sur [OpenML](https://www.openml.org/d/37)
+(colonnes nommées `preg`, `plas`… et cible `tested_positive`/`tested_negative`, à renommer).
+
 Le script détecte automatiquement le fichier. S'il est absent, il utilise des données
 **synthétiques** au même format (pratique pour tester, mais sans valeur médicale).
 

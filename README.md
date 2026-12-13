@@ -23,15 +23,24 @@ repérer les personnes à orienter vers un test sanguin, surtout là où l'accè
 
 ## Résultats
 
+Entraînement sur les **données réelles** (Pima, 768 patientes dont 268 diabétiques, soit 35 %).
+Évaluation sur un jeu de test de 154 patientes jamais vues.
+
+| Modèle (validation croisée, 5 plis) | AUC ROC |
+|---|---|
+| **Régression logistique** (retenue) | **0,84 ± 0,02** |
+| Random Forest | 0,83 ± 0,02 |
+| Gradient Boosting | 0,81 ± 0,02 |
+
 | Métrique (jeu de test) | Valeur |
 |---|---|
-| AUC ROC | 0.79 |
-| Rappel (sensibilité) | 0.71 |
-| Précision | 0.47 |
+| AUC ROC | 0,81 |
+| Rappel (sensibilité) | 0,70 |
+| Précision | 0,60 |
+| Exactitude | 0,73 |
 
-*Résultats obtenus sur des données de démonstration synthétiques. Remplacez-les par vos chiffres
-après entraînement sur le vrai dataset (voir `reports/metrics.json`). Sur le dataset Pima, les
-travaux publiés obtiennent généralement une AUC autour de 0.80 à 0.85.*
+Sur un petit dataset tabulaire, le modèle le plus simple l'emporte : c'est un résultat classique.
+La glycémie est de loin la variable la plus importante, suivie de l'IMC et du nombre de grossesses.
 
 Le seuil de classification et le poids des classes privilégient le **rappel** : en dépistage, rater un
 malade coûte plus cher qu'une fausse alerte.
