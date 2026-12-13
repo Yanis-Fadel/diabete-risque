@@ -1,0 +1,37 @@
+{
+  "data_source": "synthetic",
+  "n_rows": 768,
+  "positive_rate": 0.3098958333333333,
+  "cv": {
+    "Régression logistique": {
+      "auc_mean": 0.7536819991154357,
+      "auc_std": 0.026615747982288725
+    },
+    "Random Forest": {
+      "auc_mean": 0.7283193277310923,
+      "auc_std": 0.04764929358317514
+    },
+    "Gradient Boosting": {
+      "auc_mean": 0.727563762347044,
+      "auc_std": 0.049865318750244934
+    }
+  },
+  "best_model": "Régression logistique",
+  "test": {
+    "roc_auc": 0.7906839622641508,
+    "accuracy": 0.6623376623376623,
+    "precision": 0.4722222222222222,
+    "recall": 0.7083333333333334,
+    "f1": 0.5666666666666667
+  },
+  "importances": {
+    "Glucose": 0.16587067610062883,
+    "BMI": 0.033746069182389815,
+    "Pregnancies": 0.018887578616352107,
+    "DiabetesPedigreeFunction": 0.017482311320754583,
+    "Age": 0.008185927672955867,
+    "BloodPressure": 0.0038620283018866775,
+    "SkinThickness": -0.00041273584905671123,
+    "Insulin": -0.0030758647798742934
+  }
+}
