@@ -1,5 +1,7 @@
 # 🩺 Prédiction du risque de diabète
 
+[![Tests](https://github.com/Yanis-Fadel/diabete-risque/actions/workflows/ci.yml/badge.svg)](https://github.com/Yanis-Fadel/diabete-risque/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.13-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-app-red) ![Licence](https://img.shields.io/badge/licence-MIT-green)
+
 Modèle d'apprentissage automatique qui estime la probabilité qu'une personne soit diabétique à
 partir de 8 mesures cliniques simples, accompagné d'une **application web** (Streamlit).
 
@@ -88,6 +90,10 @@ Python · pandas · NumPy · scikit-learn · matplotlib · Streamlit · pytest �
 
 Smith, J.W. et al. (1988). *Using the ADAP learning algorithm to forecast the onset of diabetes mellitus.*
 Dataset : National Institute of Diabetes and Digestive and Kidney Diseases, via Kaggle / UCI.
+
+## Auteur
+
+**Yanis Fadel** · [GitHub](https://github.com/Yanis-Fadel)
 
 ## Licence
 
