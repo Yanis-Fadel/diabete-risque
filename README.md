@@ -63,7 +63,7 @@ malade coûte plus cher qu'une fausse alerte.
 ## Installation et utilisation
 
 ```bash
-git clone https://github.com/<votre-pseudo>/diabete-risque.git
+git clone https://github.com/Yanis-Fadel/diabete-risque.git
 cd diabete-risque
 python -m venv .venv
 source .venv/bin/activate        # Windows : .venv\Scripts\activate
